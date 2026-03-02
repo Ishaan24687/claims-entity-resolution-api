@@ -1,0 +1,14 @@
+flask==3.0.3
+flask-restful==0.3.10
+marshmallow==3.21.3
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+python-Levenshtein==0.25.1
+jellyfish==1.0.3
+recordlinkage==0.16
+sqlalchemy==2.0.30
+psycopg2-binary==2.9.9
+gunicorn==22.0.0
+python-dotenv==1.0.1
+pytest==8.2.0
