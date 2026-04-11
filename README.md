@@ -1,6 +1,6 @@
 # Claims Entity Resolution API
 
-At Lantern, one of the biggest headaches in claims processing was matching incoming provider claims to the right member record. Names are misspelled, addresses change, and sometimes the member ID is just wrong. I built a probabilistic matching system that handles all of this.
+One of the biggest headaches in claims processing was matching incoming provider claims to the right member record. Names are misspelled, addresses change, and sometimes the member ID is just wrong. I built a probabilistic matching system that handles all of this.
 
 This is the Flask API that wraps the matching engine. A provider submits a claim with whatever demographics they have — patient name, DOB, address, member ID — and the API returns the best matching member record with a confidence score. If the confidence is high enough, it auto-matches. If it's in the gray zone, it flags the claim for manual review.
 
